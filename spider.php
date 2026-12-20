@@ -87,8 +87,8 @@ function crawler($url){
 
  
 function main(){  
-    $current_url = "http://bt.shousibaocai.com/search/";//初始url
-	$keyword = "波多";
+    $current_url = "";//初始url
+	$keyword = "";
 	$current_url = $current_url.$keyword;
     $fp_puts = fopen("url.txt","ab");//记录url列表
     $fp_gets = fopen("url.txt","r");//保存url列表
